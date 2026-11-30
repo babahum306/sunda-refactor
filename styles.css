@@ -1,4 +1,4 @@
-/* Personal Pages: layout and components. Colors come from the theme chosen with the radio buttons. */
+/* Personal Pages. Colors come from the theme chosen with the radio buttons in each page. */
 :root {
   --bg: #14161a;
   --surface: rgba(255, 255, 255, 0.04);
@@ -50,8 +50,7 @@ body {
 
 a { color: var(--accent); }
 
-/* Hidden controls for the no-JavaScript theme switch and mobile menu */
-.theme-radio, .menu-check {
+.theme-radio {
   position: absolute;
   opacity: 0;
   pointer-events: none;
@@ -64,7 +63,7 @@ a { color: var(--accent); }
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
 
-/* Fluent icons, drawn as masks so they follow the text color of the theme */
+/* Fluent icons, drawn as masks so they take the theme's text color */
 .ico {
   display: inline-block;
   width: 16px;
@@ -80,7 +79,7 @@ a { color: var(--accent); }
 .ico-forest { --icon: url("https://cdn.jsdelivr.net/npm/@fluentui/svg-icons@1.1.341/icons/leaf_one_16_regular.svg"); }
 .ico-ink    { --icon: url("https://cdn.jsdelivr.net/npm/@fluentui/svg-icons@1.1.341/icons/pen_16_regular.svg"); }
 
-/* Header */
+/* Header: navigation on the left, search and theme on the right */
 .site-header {
   position: sticky;
   top: 0;
@@ -92,43 +91,30 @@ a { color: var(--accent); }
 .bar {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 0.7rem 1.25rem;
+  padding: 0.6rem 1.25rem;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 0.9rem 1.25rem;
+  gap: 0.6rem 1rem;
 }
 
-.brand {
-  font-weight: 700;
-  color: var(--text);
-  text-decoration: none;
-  margin-right: auto;
-}
-
-.menu-label {
-  display: none;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 0.3rem 0.7rem;
-  color: var(--text);
-  cursor: pointer;
-}
-
-.nav {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.1rem;
-}
-
+.nav { display: flex; gap: 0.3rem; }
 .nav a {
   color: var(--muted);
   text-decoration: none;
-  padding: 0.2rem 0;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
 }
-.nav a:hover, .nav a[aria-current="page"] { color: var(--accent); }
-.nav a[aria-current="page"] { font-weight: 600; }
+.nav a:hover { color: var(--text); background: var(--surface); }
+.nav a[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 600;
+  background: var(--surface);
+}
+
+.tools { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; }
 
 .theme-switch {
   display: inline-flex;
@@ -139,7 +125,7 @@ a { color: var(--accent); }
 .theme-switch label {
   display: inline-flex;
   align-items: center;
-  padding: 0.25rem 0.7rem;
+  padding: 0.3rem 0.7rem;
   font-size: 0.82rem;
   color: var(--muted);
   cursor: pointer;
@@ -147,20 +133,16 @@ a { color: var(--accent); }
 }
 .theme-switch label:hover { color: var(--text); }
 
-/* Search with a dropdown of the other pages */
-.search {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-}
+/* Search: the dropdown stays open while the box is focused or the pointer is over the list */
+.search { position: relative; }
+
 .search input {
   background: var(--bg);
   color: var(--text);
   border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 0.35rem 0.6rem;
-  width: 14rem;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  width: 220px;
   font: inherit;
   font-size: 0.9rem;
 }
@@ -169,40 +151,43 @@ a { color: var(--accent); }
 .results {
   display: none;
   position: absolute;
-  top: calc(100% + 6px);
+  top: calc(100% + 8px);
   right: 0;
   width: min(380px, 92vw);
-  max-height: 340px;
+  max-height: min(60vh, 420px);
   overflow-y: auto;
   margin: 0;
   padding: 0.35rem;
   list-style: none;
   background: var(--surface-strong);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 14px;
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
   z-index: 40;
 }
+.search:hover .results,
 .search:focus-within .results { display: block; }
+
 .results li[hidden] { display: none; }
 .results a {
   display: block;
-  padding: 0.5rem 0.65rem;
-  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+  border-radius: 9px;
   text-decoration: none;
   color: var(--text);
 }
-.results a:hover, .results a:focus {
+.results a:hover,
+.results a:focus {
   background: var(--surface);
   color: var(--accent);
   outline: none;
 }
-.results .r-title { display: block; font-weight: 600; }
-.results .r-preview { display: block; font-size: 0.85rem; color: var(--muted); }
-.results .r-none { padding: 0.5rem 0.65rem; color: var(--muted); font-size: 0.9rem; }
-.results .r-none[hidden] { display: none; }
+.r-title { display: block; font-weight: 600; }
+.r-preview { display: block; font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+.r-none { padding: 0.55rem 0.7rem; color: var(--muted); font-size: 0.9rem; }
+.r-none[hidden] { display: none; }
 
-/* Layout */
+/* Page content */
 main.wrap {
   max-width: 1100px;
   margin: 0 auto;
@@ -295,20 +280,12 @@ h3 { font-size: 1.05rem; margin: 0; }
   font-size: 0.9rem;
 }
 
-/* Small screens: the menu collapses behind a button, no script needed */
 @media (max-width: 760px) {
-  .menu-label { display: inline-block; }
-  .nav {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.4rem;
-    padding-top: 0.4rem;
-  }
-  #menu-toggle:checked ~ .site-header .nav { display: flex; }
-  .search { width: 100%; }
-  .search input { flex: 1; width: auto; min-width: 0; }
+  .bar { flex-direction: column; align-items: stretch; }
+  .nav { justify-content: center; }
+  .tools { justify-content: space-between; }
+  .search input { width: 100%; }
+  .search { flex: 1; min-width: 180px; }
   .results { left: 0; right: 0; width: auto; }
   .hero-profile { grid-template-columns: 1fr; }
   .hero-profile > img { max-height: 280px; }
