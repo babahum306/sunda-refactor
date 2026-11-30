@@ -1,0 +1,12 @@
+:root[data-theme="ink"] {
+  color-scheme: light;
+  --bg: #eef1f6;
+  --surface: #ffffff;
+  --text: #0d1b2a;
+  --muted: #4a5a6e;
+  --accent: #1d4ed8;
+  --accent-soft: #dbe6fb;
+  --border: #c3ccd9;
+  --font: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Sundanese", sans-serif;
+  --heading-font: var(--font);
+}

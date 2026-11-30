@@ -1,0 +1,8 @@
+<label class="theme-switch">
+  <span class="sr-only">Tema</span>
+  <select id="theme-select" aria-label="Tema">
+    {% for t in site.data.themes %}
+    <option value="{{ t.id }}">{{ t.label }}</option>
+    {% endfor %}
+  </select>
+</label>

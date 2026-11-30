@@ -1,0 +1,8 @@
+- id: paper
+  label: Paper
+- id: night
+  label: Night
+- id: forest
+  label: Forest
+- id: ink
+  label: Ink
