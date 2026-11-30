@@ -3,7 +3,7 @@
 (function () {
   var KEY = "personal-pages-theme";
 
-  // Remember the chosen theme between pages (needs JavaScript and localStorage)
+  // Remember the chosen theme between pages
   try {
     var saved = localStorage.getItem(KEY);
     var radio = saved && document.getElementById("t-" + saved);
@@ -16,22 +16,40 @@
     });
   });
 
-  // Search: only pages other than the current one are in the list.
-  // Pressing Search goes to the first page whose name matches.
-  document.querySelectorAll("form[data-search]").forEach(function (form) {
-    var msg = form.querySelector(".search-msg");
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var q = form.q.value.trim().toLowerCase();
-      if (!q) { if (msg) msg.textContent = ""; return; }
-      var options = Array.prototype.slice.call(form.querySelectorAll("option"));
-      var hit = options.find(function (o) { return o.value.toLowerCase() === q; }) ||
-                options.find(function (o) { return o.value.toLowerCase().indexOf(q) !== -1; });
-      if (hit) {
-        location.href = hit.getAttribute("data-url");
-      } else if (msg) {
-        msg.textContent = "Tidak ada halaman yang cocok.";
-      }
+  // Search dropdown: an empty box lists every other page; typing filters by name and preview.
+  var input = document.getElementById("search-input");
+  var list = document.getElementById("page-results");
+  if (!input || !list) return;
+
+  var items = Array.prototype.slice.call(list.querySelectorAll("li[data-search]"));
+  var none = list.querySelector(".r-none");
+
+  function filter() {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (li) {
+      var match = !q || li.getAttribute("data-search").indexOf(q) !== -1;
+      li.hidden = !match;
+      if (match) shown++;
     });
+    if (none) none.hidden = shown > 0;
+  }
+
+  input.addEventListener("input", filter);
+  filter();
+
+  // Arrow down moves from the box into the list
+  input.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown") {
+      var first = list.querySelector("li:not([hidden]) a");
+      if (first) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  // Enter opens the first visible match
+  input.form.addEventListener("submit", function (e) {
+    var first = list.querySelector("li:not([hidden]) a");
+    e.preventDefault();
+    if (first) location.href = first.getAttribute("href");
   });
 })();

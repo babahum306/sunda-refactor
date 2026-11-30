@@ -15,29 +15,14 @@
 <input type="checkbox" id="menu-toggle" class="menu-check" aria-hidden="true" tabindex="-1">
 <header class="site-header">
   <div class="bar">
-    <a class="brand" href="../index.html">Personal Pages</a>
+    <a class="brand" href="../index.html">Sites Sunda</a>
     <label class="menu-label" for="menu-toggle">Menu</label>
-    <nav class="nav" aria-label="Main">
-      <a href="../index.html">Home</a>
-      <a href="../sunda.html">Sites Sunda</a>
-      <a href="buku.html" aria-current="page">Buku Digital</a>
-      <a href="profil.html">Profil</a>
-      <a href="../pkwurekayasa.html">PKWU Rekayasa</a>
-      <span class="nav-group" tabindex="0">Worldbuilding<span class="sub"><a href="#">Map</a><a href="#">Drawing</a><a href="#">Story</a></span></span>
-      <span class="nav-disabled" aria-disabled="true">Disabled</span>
-    </nav>
-    <div class="theme-switch" role="group" aria-label="Theme"><label for="t-dark">Dark</label><label for="t-light">Light</label><label for="t-forest">Forest</label><label for="t-ink">Ink</label></div>
-    <form class="search" data-search role="search" action="#">
-      <label class="sr-only" for="search-input">Search</label>
-      <input id="search-input" type="search" name="q" list="other-pages" placeholder="Search other pages" autocomplete="off">
-      <datalist id="other-pages">
-<option value="Home" data-url="../index.html"></option>
-<option value="Sites Sunda" data-url="../sunda.html"></option>
-<option value="Profil" data-url="profil.html"></option>
-<option value="PKWU Rekayasa" data-url="../pkwurekayasa.html"></option>
-      </datalist>
-      <button type="submit">Search</button>
-      <span class="search-msg" aria-live="polite"></span>
+    <nav class="nav" aria-label="Main"><a href="../index.html">Home</a><a href="buku.html" aria-current="page">Buku Digital</a><a href="profil.html">Profil</a></nav>
+    <div class="theme-switch" role="group" aria-label="Theme"><label for="t-dark"><span class="ico ico-dark" aria-hidden="true"></span>Dark</label><label for="t-light"><span class="ico ico-light" aria-hidden="true"></span>Light</label><label for="t-forest"><span class="ico ico-forest" aria-hidden="true"></span>Forest</label><label for="t-ink"><span class="ico ico-ink" aria-hidden="true"></span>Ink</label></div>
+    <form class="search" role="search" action="#">
+      <label class="sr-only" for="search-input">Search pages</label>
+      <input id="search-input" type="search" placeholder="Search pages" autocomplete="off" aria-controls="page-results">
+      <ul class="results" id="page-results"><li data-search="home wilujeng sumping di halaman wéb buku digital basa sunda abdi."><a href="../index.html"><span class="r-title">Home</span><span class="r-preview">Wilujeng sumping di halaman wéb buku digital basa Sunda abdi.</span></a></li><li data-search="profil biodata siswa jeung basa sunda saur abdi."><a href="profil.html"><span class="r-title">Profil</span><span class="r-preview">Biodata siswa jeung Basa Sunda saur abdi.</span></a></li><li class="r-none" hidden>Tidak ada halaman yang cocok.</li></ul>
     </form>
   </div>
 </header>

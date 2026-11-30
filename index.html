@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Personal Pages</title>
+  <title>Sites Sunda Akbar X-7</title>
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
 </head>
@@ -15,42 +15,34 @@
 <input type="checkbox" id="menu-toggle" class="menu-check" aria-hidden="true" tabindex="-1">
 <header class="site-header">
   <div class="bar">
-    <a class="brand" href="index.html">Personal Pages</a>
+    <a class="brand" href="index.html">Sites Sunda</a>
     <label class="menu-label" for="menu-toggle">Menu</label>
-    <nav class="nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="sunda.html">Sites Sunda</a>
-      <a href="subpages/buku.html">Buku Digital</a>
-      <a href="subpages/profil.html">Profil</a>
-      <a href="pkwurekayasa.html">PKWU Rekayasa</a>
-      <span class="nav-group" tabindex="0">Worldbuilding<span class="sub"><a href="#">Map</a><a href="#">Drawing</a><a href="#">Story</a></span></span>
-      <span class="nav-disabled" aria-disabled="true">Disabled</span>
-    </nav>
-    <div class="theme-switch" role="group" aria-label="Theme"><label for="t-dark">Dark</label><label for="t-light">Light</label><label for="t-forest">Forest</label><label for="t-ink">Ink</label></div>
-    <form class="search" data-search role="search" action="#">
-      <label class="sr-only" for="search-input">Search</label>
-      <input id="search-input" type="search" name="q" list="other-pages" placeholder="Search other pages" autocomplete="off">
-      <datalist id="other-pages">
-<option value="Sites Sunda" data-url="sunda.html"></option>
-<option value="Buku Digital" data-url="subpages/buku.html"></option>
-<option value="Profil" data-url="subpages/profil.html"></option>
-<option value="PKWU Rekayasa" data-url="pkwurekayasa.html"></option>
-      </datalist>
-      <button type="submit">Search</button>
-      <span class="search-msg" aria-live="polite"></span>
+    <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="subpages/buku.html">Buku Digital</a><a href="subpages/profil.html">Profil</a></nav>
+    <div class="theme-switch" role="group" aria-label="Theme"><label for="t-dark"><span class="ico ico-dark" aria-hidden="true"></span>Dark</label><label for="t-light"><span class="ico ico-light" aria-hidden="true"></span>Light</label><label for="t-forest"><span class="ico ico-forest" aria-hidden="true"></span>Forest</label><label for="t-ink"><span class="ico ico-ink" aria-hidden="true"></span>Ink</label></div>
+    <form class="search" role="search" action="#">
+      <label class="sr-only" for="search-input">Search pages</label>
+      <input id="search-input" type="search" placeholder="Search pages" autocomplete="off" aria-controls="page-results">
+      <ul class="results" id="page-results"><li data-search="buku digital catetan materi basa sunda: kamus, babad, aksara, biantara, sajak, cerpen, sareng sajabana."><a href="subpages/buku.html"><span class="r-title">Buku Digital</span><span class="r-preview">Catetan materi Basa Sunda: kamus, babad, aksara, biantara, sajak, cerpen, sareng sajabana.</span></a></li><li data-search="profil biodata siswa jeung basa sunda saur abdi."><a href="subpages/profil.html"><span class="r-title">Profil</span><span class="r-preview">Biodata siswa jeung Basa Sunda saur abdi.</span></a></li><li class="r-none" hidden>Tidak ada halaman yang cocok.</li></ul>
     </form>
   </div>
 </header>
 
 <main class="wrap">
 
-<section class="hero"><div class="hero-body"><h1>Personal Pages</h1></div></section>
-<div class="grid">
-  <div class="card"><h3>Sites Sunda</h3><a class="btn" href="sunda.html">Sites Sunda</a></div>
-  <div class="card"><h3>Worldbuilding</h3>
-    <ul><li>Map</li><li>Drawing</li><li>Story</li></ul>
+<section class="hero">
+  <img src="res/gedungSate1114.png" alt="Gedung Sate">
+  <div class="hero-body">
+    <h1>Wilujeng Sumping</h1>
+    <p class="aksara">ᮝᮤᮜᮥᮏᮦᮀᮞᮥᮙ᮪ᮕᮤᮀ ᮞᮥᮙ᮪ᮕᮤᮀ</p>
+    <p class="lead">Wilujeng sumping di halaman wéb buku digital basa Sunda abdi.</p>
   </div>
+</section>
+<div class="grid">
+  <div class="card"><h3>Profil</h3><p>Biodata siswa</p><a class="btn" href="subpages/profil.html">Profil</a></div>
+  <div class="card"><h3>Buku Digital</h3><p>Buku digital ngeunaan materi Basa Sunda</p><a class="btn" href="subpages/buku.html">Buku Digital</a></div>
 </div>
+<h2 class="section">Mutiara Hikmah Kiwari</h2>
+<blockquote class="block-text quote">Mending kendor ngagembol, tibatan gancang pincang.</blockquote>
 
 </main>
 <footer class="site-footer">Muhammad Akbar Pramoedya A. - babahum306</footer>
