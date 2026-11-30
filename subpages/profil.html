@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil | Biodata</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../main.js" defer></script>
+</head>
+<body>
+<input type="radio" name="theme" id="t-dark" class="theme-radio" checked>
+<input type="radio" name="theme" id="t-light" class="theme-radio">
+<input type="radio" name="theme" id="t-forest" class="theme-radio">
+<input type="radio" name="theme" id="t-ink" class="theme-radio">
+<input type="checkbox" id="menu-toggle" class="menu-check" aria-hidden="true" tabindex="-1">
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="../index.html">Personal Pages</a>
+    <label class="menu-label" for="menu-toggle">Menu</label>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../sunda.html">Sites Sunda</a>
+      <a href="buku.html">Buku Digital</a>
+      <a href="profil.html" aria-current="page">Profil</a>
+      <a href="../pkwurekayasa.html">PKWU Rekayasa</a>
+      <span class="nav-group" tabindex="0">Worldbuilding<span class="sub"><a href="#">Map</a><a href="#">Drawing</a><a href="#">Story</a></span></span>
+      <span class="nav-disabled" aria-disabled="true">Disabled</span>
+    </nav>
+    <div class="theme-switch" role="group" aria-label="Theme"><label for="t-dark">Dark</label><label for="t-light">Light</label><label for="t-forest">Forest</label><label for="t-ink">Ink</label></div>
+    <form class="search" data-search role="search" action="#">
+      <label class="sr-only" for="search-input">Search</label>
+      <input id="search-input" type="search" name="q" list="other-pages" placeholder="Search other pages" autocomplete="off">
+      <datalist id="other-pages">
+<option value="Home" data-url="../index.html"></option>
+<option value="Sites Sunda" data-url="../sunda.html"></option>
+<option value="Buku Digital" data-url="buku.html"></option>
+<option value="PKWU Rekayasa" data-url="../pkwurekayasa.html"></option>
+      </datalist>
+      <button type="submit">Search</button>
+      <span class="search-msg" aria-live="polite"></span>
+    </form>
+  </div>
+</header>
+
+<main class="wrap">
+
+<h1>Profil Siswa</h1>
+
+<section class="hero">
+  <div class="grid" style="grid-template-columns: minmax(200px, 1fr) 2fr; gap:0;">
+    <img src="res/self_2.png" alt="Foto profil" style="width:100%; height:100%; object-fit:cover; display:block;">
+    <div class="hero-body">
+      <h3>Biodata</h3>
+      <p>Wasta: Muhammad Akbar Pramoedya Adhitama</p>
+      <p class="aksara">ᮙᮥᮠᮙ᮪ᮙᮓ᮪ ᮃᮊ᮪ᮘᮢ ᮕᮢᮙᮧᮈᮓ᮪ᮚ ᮃᮓ᮪ᮠᮤᮒᮙ</p>
+      <p>Lahir: Bandung, 30 Juni 2009</p>
+      <p class="aksara">|᮳᮰| ᮏᮥᮔᮤ |᮲᮰᮰᮹|</p>
+      <p>Padumukan: Jl. Gegerkalong Girang no.57C</p>
+      <p class="aksara">ᮏᮜᮔ᮪ ᮌᮦᮌᮦᮛ᮪ᮊᮜᮧᮀ ᮌᮤᮛᮀ ᮔᮧ. |᮵᮷|ᮎ᮪</p>
+      <p>Sakola: SMAN 3 Bandung</p>
+      <p class="aksara">ᮞ᮪ᮙ᮪ᮃᮔ᮪ |᮳| ᮘᮔ᮪ᮓᮥᮀ</p>
+      <p>Kelas/Angkatan: XI7 3'27</p>
+      <p class="aksara">ᮟ᮪ᮄ|᮷| |᮳'᮲᮷|</p>
+    </div>
+  </div>
+</section>
+
+<section class="hero">
+  <div class="hero-body">
+    <h1>Basa Sunda Saur Abdi</h1>
+    <p class="aksara">ᮘᮞ ᮞᮥᮔ᮪ᮓ ᮞᮅᮛ᮪ ᮃᮘ᮪ᮓᮤ</p>
+    <p class="lead">Lamun saur abdi mah Basa Sunda teh penting, kedah diajarkeun hususna pikeun barudak di lemah Priangan. Ieu teh supaya barudak kiwari bisa nyaah kana kabudayaan daérah sorangan, jeung pikeun ngalestarikeun kabudayaan Sunda di Indonésia.</p>
+  </div>
+</section>
+
+<h2 class="section">Hobi</h2>
+<div class="grid">
+  <div class="card"><h3>Nulis</h3><p>Nulis carita ngeunaan dunya anu teu aya (worldbuilding)</p></div>
+  <div class="card"><h3>Programming (ngoding)</h3><p>Nulis program, paréntah pikeun komputer</p></div>
+  <div class="card"><h3>Leumpang</h3><p>Leumpang sorangan, di tempat anu sepi</p></div>
+</div>
+
+</main>
+<footer class="site-footer">Muhammad Akbar Pramoedya A. - babahum306</footer>
+</body>
+</html>

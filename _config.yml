@@ -1,8 +1,0 @@
-title: Sunda
-description: Bahasa, budaya, dan tulisan Sunda.
-lang: su
-default_theme: paper
-# Set this if the site is served from a subpath, e.g. "/sunda-refactor"
-baseurl: ""
-exclude:
-  - README.md

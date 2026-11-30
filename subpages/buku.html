@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="su">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buku Digital Basa Sunda</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../main.js" defer></script>
+</head>
+<body>
+<input type="radio" name="theme" id="t-dark" class="theme-radio" checked>
+<input type="radio" name="theme" id="t-light" class="theme-radio">
+<input type="radio" name="theme" id="t-forest" class="theme-radio">
+<input type="radio" name="theme" id="t-ink" class="theme-radio">
+<input type="checkbox" id="menu-toggle" class="menu-check" aria-hidden="true" tabindex="-1">
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="../index.html">Personal Pages</a>
+    <label class="menu-label" for="menu-toggle">Menu</label>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../sunda.html">Sites Sunda</a>
+      <a href="buku.html" aria-current="page">Buku Digital</a>
+      <a href="profil.html">Profil</a>
+      <a href="../pkwurekayasa.html">PKWU Rekayasa</a>
+      <span class="nav-group" tabindex="0">Worldbuilding<span class="sub"><a href="#">Map</a><a href="#">Drawing</a><a href="#">Story</a></span></span>
+      <span class="nav-disabled" aria-disabled="true">Disabled</span>
+    </nav>
+    <div class="theme-switch" role="group" aria-label="Theme"><label for="t-dark">Dark</label><label for="t-light">Light</label><label for="t-forest">Forest</label><label for="t-ink">Ink</label></div>
+    <form class="search" data-search role="search" action="#">
+      <label class="sr-only" for="search-input">Search</label>
+      <input id="search-input" type="search" name="q" list="other-pages" placeholder="Search other pages" autocomplete="off">
+      <datalist id="other-pages">
+<option value="Home" data-url="../index.html"></option>
+<option value="Sites Sunda" data-url="../sunda.html"></option>
+<option value="Profil" data-url="profil.html"></option>
+<option value="PKWU Rekayasa" data-url="../pkwurekayasa.html"></option>
+      </datalist>
+      <button type="submit">Search</button>
+      <span class="search-msg" aria-live="polite"></span>
+    </form>
+  </div>
+</header>
+
+<main class="wrap">
+
+<h1>Buku Digital Basa Sunda</h1>
+<p class="lead">Catetan materi Basa Sunda</p>
+
+<h2 class="section">Kelas 10</h2>
+<div class="grid">
+  <div class="card"><h3>Kamus</h3><p>Kamus Basa Sunda - Basa Indonésia.</p><a class="btn" href="book/kamus.html">Kamus</a></div>
+  <div class="card"><h3>Babad</h3><p>Salah sahiji jenis dongeng anu ngandung unsur sejarah.</p><a class="btn" href="book/babad.html">Babad</a></div>
+  <div class="card"><h3>Aksara Sunda</h3><p>Aksara anu digunakeun pikeun nulis nganggo Basa Sunda.</p><a class="btn" href="book/aksara.html">Aksara Sunda</a></div>
+  <div class="card"><h3>Biantara</h3><p>Nyarita di hareupeun balarea.</p><a class="btn" href="book/biantara.html">Biantara</a></div>
+  <div class="card"><h3>Sajak</h3><p>Karya sastra nu mangrupa ébréhan tina sikap, jiwa jeung ékspresi pangarang.</p><a class="btn" href="book/sajak.html">Sajak</a></div>
+  <div class="card"><h3>Kawih</h3><p>Lagu; sajak anu aya nadana.</p><a class="btn" href="book/kawih.html">Kawih</a></div>
+</div>
+
+<h2 class="section">Kelas 11</h2>
+<div class="grid">
+  <div class="card"><h3>Cerpen</h3><p>Carita pondok ngeunaan kahirupan sapopoé.</p><a class="btn" href="book/cerpen.html">Cerpen</a></div>
+  <div class="card"><h3>Biografi</h3><p>Prosa ngeunaan riwayat kahirupan hiji jalma/tokoh.</p><a class="btn" href="book/biografi.html">Biografi</a></div>
+  <div class="card"><h3>Warta</h3><p>Berita; Laporan informasi tina peristiwa anu singget.</p><a class="btn" href="book/warta.html">Warta</a></div>
+</div>
+
+<h2 class="section">Lainnya</h2>
+<div class="grid">
+  <div class="card"><h3>Wawacan</h3><p>Nyarita ngeunaan wangun pupuh.</p><a class="btn" href="book/wawacan.html">Wawacan</a></div>
+  <div class="card"><h3>Sisindiran</h3><p>Pantun Sunda dina wangun puisi.</p><a class="btn" href="book/sisindiran.html">Sisindiran</a></div>
+  <div class="card"><h3>Kacindekan</h3><p>----</p><a class="btn" href="book/kacindekan.html">Kacindekan</a></div>
+</div>
+
+</main>
+<footer class="site-footer">Muhammad Akbar Pramoedya A. - babahum306</footer>
+</body>
+</html>
