@@ -290,3 +290,19 @@ h3 { font-size: 1.05rem; margin: 0; }
   .hero-profile { grid-template-columns: 1fr; }
   .hero-profile > img { max-height: 280px; }
 }
+
+/* Breadcrumb and small tags for book subpages */
+.crumbs { font-size: 0.9rem; color: var(--muted); margin-bottom: 0.6rem; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--accent); }
+.crumbs .sep { margin: 0 0.4rem; }
+.tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
